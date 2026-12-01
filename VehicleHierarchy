@@ -7,9 +7,7 @@ protected:
     string brand;
     string model;
 public:
-    Vehicle(string b, string m) : brand(b), model(m)
-    {
-    }
+    Vehicle(string b, string m) : brand(b), model(m) {}
     void displayVehicle()
     {
         cout << "Brand: " << brand << "\nModel: " << model << endl;
@@ -22,9 +20,7 @@ protected:
     string fuelType;
 public:
     Car(string b, string m, int seats, string fuel)
-        : Vehicle(b, m), seatingCapacity(seats), fuelType(fuel)
-    {
-    }
+        : Vehicle(b, m), seatingCapacity(seats), fuelType(fuel){}
     void displayCar()
     {
         displayVehicle(); 
@@ -43,9 +39,7 @@ public:
                 float battery, float time)
         : Car(b, m, seats, fuel),
           batteryCapacity(battery),
-          chargingTime(time)
-    {
-    }
+          chargingTime(time) {}
     void displayElectricCar()
     {
         cout << "=== Electric Car Specifications ===" << endl;
@@ -58,8 +52,7 @@ public:
 };
 int main()
 {
-    ElectricCar myTesla("Tesla", "Model S Plaid", 5,
-                        "Electric", 100.0, 1.5);
+    ElectricCar myTesla("Tesla", "Model S Plaid", 5, "Electric", 100.0, 1.5);
     myTesla.displayElectricCar();
     return 0;
 }
